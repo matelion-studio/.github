@@ -22,6 +22,12 @@
 
 Packages: **Start · Business · Premium**. Details at [matelionstudio.com](https://matelionstudio.com).
 
+### Work
+
+| Project | Type | Live |
+| --- | --- | --- |
+| [Villa Istra Kamenjak](https://github.com/matelion-studio/villa-istra-kamenjak) | Client project · holiday villa in Premantura | [View site](https://matelion-studio.github.io/villa-istra-kamenjak/) |
+
 ### How we build
 
 Static-first, mobile-first and fast: semantic HTML, modern CSS, JavaScript and Vue where it adds value. Every site is responsive, accessible and ready for search engines from day one.

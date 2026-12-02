@@ -28,7 +28,7 @@ Packages: **Start · Business · Premium**. Details at [matelionstudio.com](http
 | --- | --- | --- | --- |
 | [Villa Istra Kamenjak](https://github.com/matelion-studio/villa-istra-kamenjak) | Client project · holiday apartments in Premantura | EN, DE | [Live preview](https://matelion-studio.github.io/villa-istra-kamenjak/) · [Case study](https://matelionstudio.com/work/villa-istra-kamenjak) |
 | [Matelion Studio website](https://github.com/matelion-studio/matelionstudio.com) | Our own site · hand-coded, Lighthouse 96–100 | EN, HR | [matelionstudio.com](https://matelionstudio.com) |
-| Crvenica | Concept · one-page olive oil shop, Istria | HR, EN | [Case study](https://matelionstudio.com/work/crvenica) |
+| [Crvenica](https://github.com/matelion-studio/crvenica) | Concept · one-page olive oil shop, Istria | HR, EN | [Case study](https://matelionstudio.com/work/crvenica) |
 | [Ridgeback Barber Co.](https://github.com/matelion-studio/ridgeback-barber) | Concept · barbershop in Pittsburgh, Start package | EN | [Case study](https://matelionstudio.com/work/ridgeback-barber-co) |
 
 Concepts are complete example sites for invented businesses, so you can see what a finished project looks like.
